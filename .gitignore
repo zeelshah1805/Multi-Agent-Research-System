@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+eval/results.json
+eval/results.csv
+.streamlit/
+
+# Internal planning / notes (not for public repo)
+PLAN.md

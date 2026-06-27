@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "question": "What is the current state of quantum computing and its main technical limitations?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["qubit types (superconducting, photonic, trapped ion)", "decoherence and error rates", "NISQ era", "leading companies (IBM, Google, IonQ)", "quantum advantage milestones"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 2,
+    "question": "Compare the battery supply-chain strategies of Tesla, BYD, and Volkswagen.",
+    "complexity": "complex",
+    "rubric": {
+      "key_topics": ["vertical integration vs. partnerships", "raw material sourcing (lithium, cobalt)", "gigafactory investments", "LFP vs. NMC chemistry choices", "recent supply-chain announcements"],
+      "min_findings": 5
+    }
+  },
+  {
+    "id": 3,
+    "question": "What are the most promising approaches in protein structure prediction beyond AlphaFold2?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["AlphaFold3", "ESMFold", "RoseTTAFold", "protein complex prediction", "limitations of current models"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 4,
+    "question": "How do TSMC, Samsung, and Intel compare in advanced semiconductor manufacturing as of 2025?",
+    "complexity": "complex",
+    "rubric": {
+      "key_topics": ["2nm / 3nm process nodes", "yield rates", "EUV and High-NA EUV adoption", "customer base", "capacity expansion plans"],
+      "min_findings": 5
+    }
+  },
+  {
+    "id": 5,
+    "question": "What is retrieval-augmented generation (RAG) and what are its current limitations?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["vector store retrieval", "chunking strategies", "hallucination reduction", "multi-hop reasoning", "latency vs. accuracy tradeoffs"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 6,
+    "question": "What caused the collapse of Silicon Valley Bank in 2023 and what regulatory changes followed?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["duration mismatch and bond portfolio losses", "bank run dynamics", "FDIC intervention", "Basel III endgame proposals", "BTFP program"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 7,
+    "question": "What are the leading open-source large language models in 2025 and how do they compare to proprietary ones?",
+    "complexity": "complex",
+    "rubric": {
+      "key_topics": ["Llama 3", "Mistral / Mixtral", "Qwen2.5", "benchmark comparisons (MMLU, HumanEval)", "deployment cost differences", "fine-tuning ecosystem"],
+      "min_findings": 5
+    }
+  },
+  {
+    "id": 8,
+    "question": "What is the current scientific consensus on CRISPR base editing and its therapeutic applications?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["base editors vs. prime editors", "in-vivo vs. ex-vivo delivery", "sickle cell / beta-thalassemia trials", "off-target effects", "FDA approvals"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 9,
+    "question": "How does India's production-linked incentive (PLI) scheme compare to the US CHIPS Act and the EU Chips Act in attracting semiconductor investment?",
+    "complexity": "complex",
+    "rubric": {
+      "key_topics": ["subsidy structure and amounts", "targeted segments (fab vs. ATMP)", "companies attracted", "implementation progress", "effectiveness critique"],
+      "min_findings": 5
+    }
+  },
+  {
+    "id": 10,
+    "question": "What are the main architectural differences between transformer-based and state-space models (e.g., Mamba)?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["attention vs. selective state space", "linear vs. quadratic scaling", "long-context performance", "Mamba benchmarks", "hybrid architectures"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 11,
+    "question": "What is the current state of nuclear fusion energy and the timeline to commercialization?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["NIF ignition results", "tokamak vs. inertial confinement", "private companies (Commonwealth Fusion, TAE, Helion)", "remaining engineering challenges", "realistic timeline estimates"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 12,
+    "question": "Compare Kubernetes, Docker Swarm, and Nomad as container orchestration platforms.",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["operational complexity", "scaling capabilities", "ecosystem and tooling", "use-case fit", "adoption trends"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 13,
+    "question": "What are the geopolitical implications of China's dominance in rare earth element processing?",
+    "complexity": "complex",
+    "rubric": {
+      "key_topics": ["China's market share in refining", "US and EU dependency", "alternative supply chain efforts", "export restrictions history", "defense and EV supply impact"],
+      "min_findings": 5
+    }
+  },
+  {
+    "id": 14,
+    "question": "How does vector search work and what are the tradeoffs between HNSW, IVF, and PQ indexing methods?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["approximate nearest neighbor (ANN)", "HNSW graph structure", "IVF clustering", "product quantization compression", "recall vs. latency tradeoffs"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 15,
+    "question": "What were the key lessons from the Boeing 737 MAX crashes and how did the FAA oversight model change?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["MCAS system design flaw", "delegated authority (ODA) model", "FAA organizational review", "737 MAX 9 door plug incident", "regulatory reform outcomes"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 16,
+    "question": "What is the state of the art in AI agents for software engineering (code generation, debugging, testing)?",
+    "complexity": "complex",
+    "rubric": {
+      "key_topics": ["SWE-bench benchmarks", "tool use and scaffolding approaches", "Devin / OpenHands / Cursor comparisons", "limitations in complex repos", "human-in-the-loop patterns"],
+      "min_findings": 5
+    }
+  },
+  {
+    "id": 17,
+    "question": "What caused the 2022 crypto market crash and what happened to FTX and Terra/LUNA?",
+    "complexity": "complex",
+    "rubric": {
+      "key_topics": ["LUNA/UST de-peg mechanism", "contagion to 3AC and Celsius", "FTX misuse of customer funds", "SBF trial outcome", "regulatory aftermath"],
+      "min_findings": 5
+    }
+  },
+  {
+    "id": 18,
+    "question": "How does carbon capture and storage (CCS) work and what is its current deployment scale?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["post-combustion vs. direct air capture", "geological storage mechanisms", "current operational capacity (Mtpa)", "cost per tonne trends", "major projects and companies"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 19,
+    "question": "What are the latest developments in weight-loss drugs (GLP-1 agonists) and their market impact?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["semaglutide (Ozempic/Wegovy) mechanism", "tirzepatide (Mounjaro/Zepbound)", "cardiovascular outcome trials", "supply shortages", "market size and competitive pipeline"],
+      "min_findings": 4
+    }
+  },
+  {
+    "id": 20,
+    "question": "Compare GraphQL and REST as API paradigms: when should you choose each?",
+    "complexity": "moderate",
+    "rubric": {
+      "key_topics": ["over-fetching and under-fetching", "schema and type system", "caching differences", "N+1 query problem", "adoption patterns and real-world use cases"],
+      "min_findings": 4
+    }
+  }
+]
